@@ -1,0 +1,6 @@
+{
+  "name": "Chika AI",
+  "description": "A witty, confident, and emotionally intelligent real-time voice-to-voice companion named Chika.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
